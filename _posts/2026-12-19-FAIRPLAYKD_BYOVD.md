@@ -1,6 +1,6 @@
 ---
 title: "FairplayKD.sys - Auth Gate, Kernel Pool OOB Write, and SYSTEM LPE"
-date: 2025-12-19
+date: 2026-12-19
 categories: [red-team]
 tags: [rust, BYOVD, DRIVER]
 ---
