@@ -1,5 +1,5 @@
 ---
-title: "Shadros C2 — Complete Technical Deep Dive"
+title: "Shadros C2 - Complete Technical Deep Dive"
 date: 2025-06-24
 categories: [red-team]
 tags: [rust, c2, malware-dev, red-team, shadros]
