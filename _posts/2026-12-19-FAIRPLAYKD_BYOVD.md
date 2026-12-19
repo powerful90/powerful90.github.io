@@ -211,7 +211,6 @@ The `PROCESS_ALL_ACCESS` handle came directly from the gated `CMD 0x87` primitiv
 | 4 | `CMD 0x89` reads `\??\C:\Windows\system32\drivers\etc\hosts` as a sanity check. |
 | 4b | `CMD 0x87` + `CMD 0x9b` on `winlogon.exe`, followed by remote-thread DLL injection -> SYSTEM LPE. |
 | 5 | Overflowing `CMD 0x89` with marker file (`InputBufferLength=94`, `OutputBufferLength=4`, `read_size=0xFFFFFFFC`); proof bytes `OOB!`. |
----
 
 ## 8. Hardening Recommendations
 
